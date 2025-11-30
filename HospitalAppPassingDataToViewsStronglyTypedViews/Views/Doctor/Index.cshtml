@@ -1,0 +1,26 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860  (Interface 1st)
+*@
+@model IEnumerable<HospitalAppPassingDataToViewsStronglyTypedViews.Models.Doctor>
+
+@{
+    ViewBag.Title = "Doctors";
+}
+
+<h2>@ViewBag.PageTitle</h2>
+<p class="text-muted">@ViewBag.SubTitle</p>
+
+<div class="row">
+    @foreach (var d in Model)                       @*inteface it will display 3 doctors*@
+    {
+        <div class="col-md-4 mb-3">
+            <div class="card p-2">
+                <h5>@d.Name</h5>
+                <p class="mb-1">@d.Specialization</p>
+                <a class="btn btn-sm btn-outline-primary" href="@Url.Action("Details", "Doctor", new { id = d.Id })">Details</a>        @* 2 buttons:detials ,book :: details :: doctor:details.cshtml call w.rto their doctor id*@
+                <a class="btn btn-sm btn-primary" href="@Url.Action("Book", "Appointment")">Book</a>            @*goes to book.cshtml inside appointment folder in views (book option) *@
+            </div>
+        </div>
+    }
+</div>
+

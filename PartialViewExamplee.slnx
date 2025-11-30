@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HospitalAppPassingDataToViewsStronglyTypedViews/HospitalAppPassingDataToViewsStronglyTypedViews.csproj" Id="9e86bd3d-d4f7-40f3-82b7-979252930c52" />
+  <Project Path="LibraryApiDemoIActionResultApi/LibraryApiDemoIActionResultApi.csproj" />
+  <Project Path="PartialViewExamplee/PartialViewExamplee.csproj" />
+</Solution>

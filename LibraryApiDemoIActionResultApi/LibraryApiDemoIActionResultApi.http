@@ -1,0 +1,6 @@
+@LibraryApiDemoIActionResultApi_HostAddress = http://localhost:5058
+
+GET {{LibraryApiDemoIActionResultApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

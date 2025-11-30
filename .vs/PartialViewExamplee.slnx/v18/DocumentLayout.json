@@ -1,0 +1,767 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\viewmodels\\appointmentlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\viewmodels\\appointmentlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\viewmodels\\bookappointmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\viewmodels\\bookappointmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\views\\appointment\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\views\\appointment\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\views\\doctor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\views\\doctor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\views\\doctor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\views\\doctor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\libraryapidemoiactionresultapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|solutionrelative:libraryapidemoiactionresultapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\data\\hospitalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\data\\hospitalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\hospitalapppassingdatatoviewsstronglytypedviews.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\hospitalapppassingdatatoviewsstronglytypedviews.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\views\\appointment\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\views\\appointment\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\hospitalapppassingdatatoviewsstronglytypedviews\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9E86BD3D-D4F7-40F3-82B7-979252930C52}|HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj|solutionrelative:hospitalapppassingdatatoviewsstronglytypedviews\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\libraryapidemoiactionresultapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|solutionrelative:libraryapidemoiactionresultapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\libraryapidemoiactionresultapi\\data\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|solutionrelative:libraryapidemoiactionresultapi\\data\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\libraryapidemoiactionresultapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|solutionrelative:libraryapidemoiactionresultapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\libraryapidemoiactionresultapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|solutionrelative:libraryapidemoiactionresultapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\libraryapidemoiactionresultapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|solutionrelative:libraryapidemoiactionresultapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\libraryapidemoiactionresultapi\\libraryapidemoiactionresultapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|solutionrelative:libraryapidemoiactionresultapi\\libraryapidemoiactionresultapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\libraryapidemoiactionresultapi\\libraryapidemoiactionresultapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{97753B25-147A-F0F8-1951-5BC01362ED59}|LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj|solutionrelative:libraryapidemoiactionresultapi\\libraryapidemoiactionresultapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\views\\shared\\_editproductpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\views\\shared\\_editproductpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\partialviewexamplee.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\partialviewexamplee.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\partialviewexamplee.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\partialviewexamplee.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|c:\\users\\dell\\source\\repos\\partialviewexamplee\\partialviewexamplee\\viewmodels\\producteditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC210712-E57F-193F-5E84-D84677E9A456}|PartialViewExamplee\\PartialViewExamplee.csproj|solutionrelative:partialviewexamplee\\viewmodels\\producteditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryApiDemoIActionResultApi\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Program.cs",
+              "RelativeToolTip": "LibraryApiDemoIActionResultApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAACSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:21:09.124Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\Appointment.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\Appointment.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:45:48.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\ViewModels\\AppointmentListViewModel.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\ViewModels\\AppointmentListViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\ViewModels\\AppointmentListViewModel.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\ViewModels\\AppointmentListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:46:48.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAABAAAAAgMTMzMzMhwBsAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:45:13.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAAMAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:49:01.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\Doctor.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\Doctor.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:45:32.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAACIAAACAzMzMzEwowGgAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:44:52.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookAppointmentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\ViewModels\\BookAppointmentViewModel.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\ViewModels\\BookAppointmentViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\ViewModels\\BookAppointmentViewModel.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\ViewModels\\BookAppointmentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:46:35.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Book.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Appointment\\Book.cshtml",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Appointment\\Book.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Appointment\\Book.cshtml",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Appointment\\Book.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAC+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:49:57.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Doctor\\Details.cshtml",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Doctor\\Details.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Doctor\\Details.cshtml",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Doctor\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAACqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:07:52.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAAAYAAABAZmZmZmY0wA4AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:44:16.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Program.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Program.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Program.cs",
+              "ViewState": "AgIAABEAAAAALzMzMzMLwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:55:15.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Doctor\\Index.cshtml",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Doctor\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Doctor\\Index.cshtml",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Doctor\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwPRQAAAC5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:49:13.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:57:15.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HospitalContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Data\\HospitalContext.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Data\\HospitalContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Data\\HospitalContext.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Data\\HospitalContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:56:17.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:06:29.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HospitalAppPassingDataToViewsStronglyTypedViews.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\HospitalAppPassingDataToViewsStronglyTypedViews.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T09:45:51.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Appointment\\History.cshtml",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Appointment\\History.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Appointment\\History.cshtml",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\Appointment\\History.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T09:50:13.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T10:12:52.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "HospitalAppPassingDataToViewsStronglyTypedViews\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T10:06:03.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LibraryApiDemoIActionResultApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LibraryApiDemoIActionResultApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-29T20:37:39.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Data\\BookRepository.cs",
+              "RelativeDocumentMoniker": "LibraryApiDemoIActionResultApi\\Data\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Data\\BookRepository.cs",
+              "RelativeToolTip": "LibraryApiDemoIActionResultApi\\Data\\BookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:16:21.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryApiDemoIActionResultApi\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Models\\Book.cs",
+              "RelativeToolTip": "LibraryApiDemoIActionResultApi\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:15:52.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryApiDemoIActionResultApi\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "LibraryApiDemoIActionResultApi\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAA0AAADAz8zMzMwowBgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:14:10.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\appsettings.json",
+              "RelativeDocumentMoniker": "LibraryApiDemoIActionResultApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\appsettings.json",
+              "RelativeToolTip": "LibraryApiDemoIActionResultApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-29T20:37:24.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LibraryApiDemoIActionResultApi",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj",
+              "RelativeDocumentMoniker": "LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj",
+              "RelativeToolTip": "LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T20:34:35.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LibraryApiDemoIActionResultApi.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj",
+              "RelativeDocumentMoniker": "LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj",
+              "RelativeToolTip": "LibraryApiDemoIActionResultApi\\LibraryApiDemoIActionResultApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T20:15:24.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PartialViewExamplee\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T19:15:17.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "PartialViewExamplee\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T18:15:51.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "PartialViewExamplee\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABwAAADA/f////8hwDYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:10:48.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Models\\Product.cs",
+              "RelativeToolTip": "PartialViewExamplee\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:12:46.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "PartialViewExamplee\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T18:20:10.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_EditProductPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\Shared\\_EditProductPartial.cshtml",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Views\\Shared\\_EditProductPartial.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\Shared\\_EditProductPartial.cshtml",
+              "RelativeToolTip": "PartialViewExamplee\\Views\\Shared\\_EditProductPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T18:20:34.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PartialViewExamplee",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\PartialViewExamplee.csproj",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\PartialViewExamplee.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\PartialViewExamplee.csproj",
+              "RelativeToolTip": "PartialViewExamplee\\PartialViewExamplee.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T19:00:27.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PartialViewExamplee\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T18:57:36.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "PartialViewExamplee\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T18:57:33.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "PartialViewExamplee\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:28:56.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\appsettings.json",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\appsettings.json",
+              "RelativeToolTip": "PartialViewExamplee\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-29T18:29:56.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "jquery.validate.js",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "RelativeToolTip": "PartialViewExamplee\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-29T18:41:17.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PartialViewExamplee.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\PartialViewExamplee.csproj",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\PartialViewExamplee.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\PartialViewExamplee.csproj",
+              "RelativeToolTip": "PartialViewExamplee\\PartialViewExamplee.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T18:13:25.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "additional-methods.js",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeToolTip": "PartialViewExamplee\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-29T18:41:14.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Models\\Category.cs",
+              "RelativeToolTip": "PartialViewExamplee\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:13:06.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Program.cs",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\Program.cs",
+              "RelativeToolTip": "PartialViewExamplee\\Program.cs",
+              "ViewState": "AgIAABEAAACAMTMzMzMrwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:27:21.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProductEditViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\ViewModels\\ProductEditViewModel.cs",
+              "RelativeDocumentMoniker": "PartialViewExamplee\\ViewModels\\ProductEditViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PartialViewExamplee\\PartialViewExamplee\\ViewModels\\ProductEditViewModel.cs",
+              "RelativeToolTip": "PartialViewExamplee\\ViewModels\\ProductEditViewModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:13:56.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

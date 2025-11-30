@@ -1,0 +1,45 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860   (interface 3)
+*@
+@model HospitalAppPassingDataToViewsStronglyTypedViews.ViewModels.BookAppointmentViewModel
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+@{
+    ViewBag.Title = "Book Appointment";
+    var hospitalName = ViewData["HospitalName"] as string; // example ViewData
+}
+
+<h2>Book Appointment</h2>
+@if (!string.IsNullOrEmpty(hospitalName))
+{
+    <p class="text-muted">@hospitalName</p>
+}
+
+<form asp-action="Book" method="post" class="row g-3">
+    <div class="col-md-6">
+        <label asp-for="PatientName" class="form-label"></label>
+        <input asp-for="PatientName" class="form-control" />
+        <span asp-validation-for="PatientName" class="text-danger"></span>
+    </div>
+
+    <div class="col-md-3">
+        <label asp-for="Date" class="form-label"></label>
+        <input asp-for="Date" class="form-control" type="date" />
+        <span asp-validation-for="Date" class="text-danger"></span>
+    </div>
+
+    <div class="col-md-3">
+        <label asp-for="DoctorId" class="form-label">Doctor</label>
+        <select asp-for="DoctorId" asp-items="Model.Doctors" class="form-select"></select>
+        <span asp-validation-for="DoctorId" class="text-danger"></span>
+    </div>
+
+    <div class="col-12">
+        <button type="submit" class="btn btn-success">Book</button>                     @* it has to display : your appointment history along with  your apppointment has booked successfully.*@
+        <a class="btn btn-secondary" href="@Url.Action("Index", "Doctor")">Back to Doctors</a>   @*doctor :index method call :: again it will display interface 1 (i.e., doctor detials) *@
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
